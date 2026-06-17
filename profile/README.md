@@ -1,46 +1,72 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DreamBox-Research/.github/main/profile/assets/newframe-org-hero.svg" alt="DreamBox Research builds NewFrame: brand context in, campaign systems out." width="100%" />
+</p>
 
-# DreamBox Research
+<p align="center">
+  <a href="https://newframe.ai"><strong>newframe.ai</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:team@newframe.ai"><strong>team@newframe.ai</strong></a>
+</p>
 
-**We build NewFrame, an AI creative system for modern brand teams.**
+<br />
 
-NewFrame brings strategy, brand context, generation, review, and learning into one workflow so teams can create better work faster.
+## We build NewFrame
 
-</div>
+NewFrame is an AI creative system for brand teams. Madison reads a brand source, builds the brief, and turns that context into images, video, campaign directions, and reviewable creative variations.
 
----
+The product is built around one simple flow:
 
-## What We Are Building
+<p align="center">
+  <strong>brand source</strong>
+  &nbsp;→&nbsp;
+  <strong>brand DNA</strong>
+  &nbsp;→&nbsp;
+  <strong>creative system</strong>
+  &nbsp;→&nbsp;
+  <strong>campaign assets</strong>
+</p>
 
 <table>
   <tr>
-    <td width="33%">
-      <h3>NewFrame</h3>
-      <p>A creative workspace for turning brand knowledge, campaign goals, and product references into production-ready images, video, and campaign assets.</p>
-    </td>
-    <td width="33%">
+    <td width="33%" valign="top">
       <h3>Madison</h3>
-      <p>A conversational creative partner that helps brief, plan, generate, critique, and improve campaign work with the team's brand context.</p>
+      <p>Reads public brand context, keeps the voice in memory, and helps teams move from brief to first creative direction.</p>
     </td>
-    <td width="33%">
+    <td width="33%" valign="top">
+      <h3>Studio</h3>
+      <p>Generates product, character, image, video, and audio assets with the brand context attached to the work.</p>
+    </td>
+    <td width="33%" valign="top">
       <h3>Creative Intelligence</h3>
-      <p>Internal systems for prompt libraries, model evaluations, operator tooling, and closed-loop learning across creative production.</p>
+      <p>Maintains prompt libraries, model evaluations, operator tooling, and closed-loop learning for better campaign output.</p>
     </td>
   </tr>
 </table>
 
-## How We Work
+## Product Surface
 
-- Product-grade AI, not demos.
+<table>
+  <tr>
+    <td width="33%">
+      <img src="https://raw.githubusercontent.com/DreamBox-Research/.github/main/profile/assets/new-balance-shoe.webp" alt="A NewFrame ad output featuring a shoe creative." width="100%" />
+    </td>
+    <td width="33%">
+      <img src="https://raw.githubusercontent.com/DreamBox-Research/.github/main/profile/assets/chair-comfort-ad.webp" alt="A NewFrame ad output featuring a chair creative." width="100%" />
+    </td>
+    <td width="33%">
+      <img src="https://raw.githubusercontent.com/DreamBox-Research/.github/main/profile/assets/puma-shoe-ad.webp" alt="A NewFrame ad output featuring a fashion shoe creative." width="100%" />
+    </td>
+  </tr>
+</table>
+
+## What Matters Here
+
 - Brand context before generation.
-- Human review at important decisions.
-- Reusable tools, clear operating docs, and measurable creative experiments.
+- Real creative surfaces, not generic placeholders.
+- Human review where the decision matters.
 - Private, customer-safe infrastructure by default.
+- Small tools, clear operating docs, and measurable creative experiments.
 
-## Public Notes
+## Repositories
 
-Most repositories in this organization are private while we build with customers and partners. Public-facing materials will appear here as they become useful outside the team.
-
-## Contact
-
-For partnerships, demos, or product conversations, reach out through the DreamBox / NewFrame team.
+Most code in this organization is private while we build with customers and partners. Public-facing material will appear here when it is useful outside the team.
